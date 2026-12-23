@@ -1,4 +1,6 @@
 /* Warm paper, quiet grey cards, and the bots' own colours as the only colour. */
+@font-face { font-family: "Inter Variable"; src: url("font/inter.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+
 :root {
   color-scheme: light dark;
   --page: #f9f9f7;
@@ -9,7 +11,7 @@
   --raised: #ffffff;
   --shadow: 0 1px 2px rgb(20 20 19 / .04), 0 12px 32px -12px rgb(20 20 19 / .14);
   --focus: #2f6bd0;
-  --font: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font: "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -39,9 +41,9 @@ a { color: inherit; text-underline-offset: 3px; }
 .skip:focus { top: 12px; }
 
 h1, h2, h3 { font-weight: 400; text-wrap: balance; }
-h1 { font-size: clamp(42px, 6vw, 68px); line-height: 1.04; letter-spacing: -.035em; }
-h2 { font-size: clamp(31px, 3.8vw, 44px); line-height: 1.12; letter-spacing: -.028em; max-width: 18em; }
-h3 { font-size: 23px; line-height: 1.25; letter-spacing: -.015em; }
+h1 { font-size: clamp(42px, 6vw, 68px); line-height: 1.04; letter-spacing: -.028em; }
+h2 { font-size: clamp(31px, 3.8vw, 44px); line-height: 1.12; letter-spacing: -.022em; max-width: 18em; }
+h3 { font-size: 23px; line-height: 1.25; letter-spacing: -.012em; }
 
 .top { display: flex; align-items: center; gap: 24px; height: 72px; }
 .brand { display: flex; align-items: center; gap: 8px; margin-right: auto; font-weight: 500; font-size: 19px; text-decoration: none; }
